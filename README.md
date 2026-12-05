@@ -30,7 +30,7 @@ This application uses deep learning techniques to predict traffic volume in diff
 
 ## 📋 Prerequisites
 
-Make sure you have Python 3.7 or higher installed on your system.
+Make sure you have Python 3.7 or higher installed on your local system.
 
 ## 🚀 Installation and Setup
 
